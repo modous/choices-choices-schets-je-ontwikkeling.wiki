@@ -1,0 +1,13 @@
+Welcome to the choices-choices-schets-je-ontwikkeling wiki!
+
+<img width="498" alt="image" src="https://github.com/modous/choices-choices-schets-je-ontwikkeling/assets/34092733/e1970621-b3ab-4442-9546-d5e346f7a260">
+
+
+# Analyseren
+
+Opdracht 1:
+
+<img width="522" alt="image" src="https://github.com/modous/choices-choices-schets-je-ontwikkeling/assets/34092733/0dc9acb2-f950-4337-88e5-fca8efecbc46">
+
+
+Opdracht 2:
