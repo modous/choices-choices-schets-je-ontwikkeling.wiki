@@ -13,3 +13,8 @@ Opdracht 1:
 Opdracht 2:
 
 <img width="518" alt="image" src="https://github.com/modous/choices-choices-schets-je-ontwikkeling/assets/34092733/e69695fd-4017-4ba6-b088-1621253fe1f2">
+
+
+Opdracht 3:
+
+<img width="514" alt="image" src="https://github.com/modous/choices-choices-schets-je-ontwikkeling/assets/34092733/b401d493-eb3d-4f54-80da-c84645a48504">
